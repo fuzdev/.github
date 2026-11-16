@@ -52,7 +52,7 @@ Semantic HTML that looks good by default, Svelte components and theming, syntax 
 
 Run tasks, parse and format in the terminal or editor, analyze code, and manage many repos, with an agent skill that teaches the conventions.
 
-- **[gro](https://github.com/fuzdev/gro)** · task runner, codegen, and checks for web projects, becoming its own V8 runtime · `ready` `ts` `rust`
+- **[gro](https://github.com/fuzdev/gro)** · task runner, codegen, and checks for web projects, becoming its own V8 runtime · `experimental` `ts` `rust`
 - **[tsv](https://github.com/fuzdev/tsv)** · precise language tools for TypeScript, JS, CSS, and Svelte: parser and formatter · `ready` `rust` · [tsv.fuz.dev](https://tsv.fuz.dev/)
 - **[tsv-format](https://github.com/fuzdev/vscode-extension-tsv-format)** · VS Code extension: format on save, powered by tsv · `ready` `wasm` `ts`
 - **[svelte-docinfo](https://github.com/fuzdev/svelte-docinfo)** · static analysis for TypeScript and Svelte 5, feeding docs and tools · `ready` `ts` · [svelte-docinfo.fuz.dev](https://svelte-docinfo.fuz.dev/)

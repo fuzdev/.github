@@ -13,9 +13,7 @@ import type { Gen } from '@fuzdev/gro/gen.ts';
 import {
 	stack_layers,
 	foundation_groups,
-	STACK_LANGUAGES,
 	STACK_STATUSES,
-	type StackLanguage,
 	type StackPiece,
 	type StackStatus
 } from '../../fuz.dev/src/routes/stack/stack.ts';
@@ -52,7 +50,6 @@ export const gen: Gen = {
 		const used_statuses = (Object.keys(STACK_STATUSES) as Array<StackStatus>).filter((status) =>
 			stack_layers.some((layer) => layer.pieces.some((p) => p.status === status))
 		);
-		const languages = Object.keys(STACK_LANGUAGES) as Array<StackLanguage>;
 
 		const sections: Array<string> = [];
 
@@ -70,20 +67,13 @@ single piece or whichever parts fit your project. All of the code is licensed
 with the public-domain-equivalent [0BSD](${LICENSE_URL}).
 For the story behind it, read the [intro post](${INTRO_POST_URL}).
 
-Everything is pre-1.0 and changes without deprecation. Each piece below is
-marked by where it stands:
+Everything is pre-1.0 and changes without deprecation. Each part has a status:
 
-${used_statuses.map((status) => `- ${chip(STACK_STATUSES[status].label)} ${STACK_STATUSES[status].description}`).join('\n')}
-
-and what it's made of:
-
-${languages.map((language) => `- ${chip(language)} ${STACK_LANGUAGES[language].description}`).join('\n')}`);
+${used_statuses.map((status) => `- ${chip(STACK_STATUSES[status].label)} ${STACK_STATUSES[status].description}`).join('\n')}`);
 
 		sections.push(`## the stack
 
-From what you make down to what it's made of. The same map lives at
-[fuz.dev/stack](${FUZ_DEV_URL}/stack); names link to the repos, and the trailing
-link is the project's docs site.`);
+The same map lives at [fuz.dev/stack](${FUZ_DEV_URL}/stack).`);
 
 		for (const layer of stack_layers) {
 			sections.push(`### ${layer.name}
@@ -95,7 +85,8 @@ ${layer.pieces.map(render_piece).join('\n')}`);
 
 		sections.push(`## what it rests on
 
-Open technologies Fuz builds on, none of them Fuz's own.
+The above are the stack's first-party software projects.
+Fuz builds on the following open technologies, relying on their communities:
 
 ${foundation_groups
 	.map((group) =>
