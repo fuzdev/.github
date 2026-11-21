@@ -27,6 +27,7 @@ The same map lives at [fuz.dev/stack](https://www.fuz.dev/stack).
 What gets built on the stack, starting with the template and the apps Fuz runs itself.
 
 - **[fuz_template](https://github.com/fuzdev/fuz_template)** · starter template for SvelteKit web apps, Rust native tools, or both · `ready` `ts` `svelte` `rust` · [template.fuz.dev](https://template.fuz.dev/)
+- **[cord](https://github.com/fuzdev/cord)** · self-hosted voice, video, chat, and forums for connection with your people · `early` `ts` `svelte` `rust`
 - **[zzz](https://github.com/fuzdev/zzz)** · software garage for power users and devs · `experimental` `ts` `svelte` `rust`
 - **[zervo](https://github.com/fuzdev/zervo)** · native Zzz window host using Servo · `experimental` `rust`
 - **[fuz_forge](https://github.com/fuzdev/fuz_forge)** · personal-scale forge for self-hosting git repos, signed releases, and files · `early` `rust` `svelte`
