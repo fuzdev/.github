@@ -68,10 +68,10 @@ Run tasks, parse and format in the terminal or editor, analyze code, and manage 
 
 ### native and data
 
-System tools in Rust: set up and deploy to Linux machines, and an embeddable Postgres-compatible engine that makes tests fast today and aims to go places the elephant can't fit.
+System tools in Rust: set up and deploy to Linux machines, and an embeddable Postgres-compatible engine for fast tests and more.
 
 - **[zap](https://github.com/fuzdev/zap)** · convergent machine-state management: set up and ship to Linux machines from TypeScript · `early` `ts` `rust` · [zap.fuz.dev](https://zap.fuz.dev/)
-- **[pglet](https://github.com/fuzdev/pglet)** · small embeddable Postgres-compatible engine, native and WASM · `early` `rust`
+- **[pglet](https://github.com/fuzdev/pglet)** · vibecoded embeddable postgres for going places the elephant can't fit, and faster tests · `early` `rust`
 
 ### utilities
 
@@ -81,7 +81,7 @@ Small building blocks: helpers JS lacks, types, async, schemas, and hashing.
 - **[fuz_schema](https://github.com/fuzdev/fuz_schema)** · performance-focused schema library for JS, with a Rust side that validates JSON text · `ready` `ts` `rust` · [schema.fuz.dev](https://schema.fuz.dev/) · [intro post](https://www.fuz.dev/blog/2-claude-and-i-pushed-valibots-design-further-on-size-startup-memory-and-speed-with-fuz-schema)
 - **[blake3](https://github.com/fuzdev/blake3)** · BLAKE3 hashing compiled to WASM · `ready` `rust` `wasm`
 
-## what it rests on
+## foundations
 
 The above are the stack's first-party software projects.
 Fuz builds on the following open technologies, relying on their communities:

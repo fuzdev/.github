@@ -84,7 +84,7 @@ ${layer.blurb}
 ${layer.pieces.map(render_piece).join('\n')}`);
 		}
 
-		sections.push(`## what it rests on
+		sections.push(`## foundations
 
 The above are the stack's first-party software projects.
 Fuz builds on the following open technologies, relying on their communities:
