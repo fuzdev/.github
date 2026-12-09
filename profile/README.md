@@ -22,22 +22,27 @@ Everything is pre-1.0 and changes without deprecation. Each part has a status:
 
 The same map lives at [fuz.dev/stack](https://www.fuz.dev/stack).
 
-### apps and sites
+### apps
 
-What gets built on the stack, starting with the template and the apps Fuz runs itself.
+Apps built on the stack for anyone to run, not only developers.
 
-- **[fuz_template](https://github.com/fuzdev/fuz_template)** · starter template for SvelteKit web apps, Rust native tools, or both · `ready` `ts` `svelte` `rust` · [template.fuz.dev](https://template.fuz.dev/)
 - **[cord](https://github.com/fuzdev/cord)** · self-hosted voice, video, chat, and forums for connection with your people · `early` `ts` `svelte` `rust` · [cord.fuz.dev](https://cord.fuz.dev/)
+
+### dev apps
+
+Apps for people who build software: a garage for power users and devs with its native window host, and a forge for self-hosting git repos, releases, and files.
+
 - **[zzz](https://github.com/fuzdev/zzz)** · software garage for power users and devs · `experimental` `ts` `svelte` `rust`
 - **[zervo](https://github.com/fuzdev/zervo)** · native Zzz window host using Servo · `experimental` `rust`
 - **[fuz_forge](https://github.com/fuzdev/fuz_forge)** · personal-scale forge for self-hosting git repos, signed releases, and files · `early` `rust` `svelte`
 
 ### fullstack
 
-A backend in TypeScript or Rust or both, sharing one server pattern for auth, sessions, database, and APIs and one data model of cells, facts, and actions, with SvelteKit in front and deploys local-first or to the cloud.
+A backend in TypeScript or Rust or both, sharing one server pattern for auth, sessions, database, and APIs and one data model of cells, facts, and actions, with SvelteKit in front, deploys local-first or to the cloud, and a template to start from.
 
-- **[fuz_app](https://github.com/fuzdev/fuz_app)** · fullstack app library: auth, sessions, accounts, database, and middleware for SvelteKit and Hono · `early` `ts` · [app.fuz.dev](https://app.fuz.dev/)
 - **[fuz](https://github.com/fuzdev/fuz)** · the fuz CLI, fuzd daemon, and the Rust crates beneath the stack's servers · `early` `rust`
+- **[fuz_app](https://github.com/fuzdev/fuz_app)** · fullstack app library: auth, sessions, accounts, database, and middleware for SvelteKit and Hono · `early` `ts` · [app.fuz.dev](https://app.fuz.dev/)
+- **[fuz_template](https://github.com/fuzdev/fuz_template)** · starter template for SvelteKit web apps, Rust native tools, or both · `ready` `ts` `svelte` `rust` · [template.fuz.dev](https://template.fuz.dev/)
 
 ### frontend
 
@@ -46,20 +51,27 @@ Semantic HTML that looks good by default, Svelte components and theming, syntax 
 - **[fuz_css](https://github.com/fuzdev/fuz_css)** · semantic-first CSS framework and design system · `ready` `css` · [css.fuz.dev](https://css.fuz.dev/)
 - **[fuz_ui](https://github.com/fuzdev/fuz_ui)** · Svelte component library and frontend helpers · `ready` `svelte` · [ui.fuz.dev](https://ui.fuz.dev/)
 - **[fuz_code](https://github.com/fuzdev/fuz_code)** · syntax styler for TypeScript, Svelte, Markdown, and more · `ready` `ts` · [code.fuz.dev](https://code.fuz.dev/)
-- **[mdz](https://github.com/fuzdev/mdz)** · strict markdown dialect built for streaming, web authoring, docs, and untrusted content · `ready` `ts` · [mdz.fuz.dev](https://mdz.fuz.dev/)
+- **[mdz](https://github.com/fuzdev/mdz)** · small and strict markdown dialect built for streaming, web authoring, docs, and untrusted content · `ready` `ts` · [mdz.fuz.dev](https://mdz.fuz.dev/)
 - **[fuz_blog](https://github.com/fuzdev/fuz_blog)** · blog software from scratch with SvelteKit · `ready` `ts` `svelte` · [blog.fuz.dev](https://blog.fuz.dev/)
 
 ### tooling
 
 Run tasks, parse and format in the terminal or editor, analyze code, and manage many repos, with an agent skill that teaches the conventions.
 
-- **[gro](https://github.com/fuzdev/gro)** · task runner, codegen, and checks for web projects, becoming its own V8 runtime · `experimental` `ts` `rust`
+- **[gro](https://github.com/fuzdev/gro)** · security-first JS runtime and toolchain on V8 · `experimental` `ts` `rust`
 - **[tsv](https://github.com/fuzdev/tsv)** · precise language tools for TypeScript, JS, CSS, and Svelte: parser and formatter · `ready` `rust` · [tsv.fuz.dev](https://tsv.fuz.dev/)
 - **[tsv-format](https://github.com/fuzdev/vscode-extension-tsv-format)** · VS Code extension: format on save, powered by tsv · `ready` `wasm` `ts`
 - **[svelte-docinfo](https://github.com/fuzdev/svelte-docinfo)** · static analysis for TypeScript and Svelte 5, feeding docs and tools · `ready` `ts` · [svelte-docinfo.fuz.dev](https://svelte-docinfo.fuz.dev/)
 - **[fuz_repos](https://github.com/fuzdev/fuz_repos)** · multi-repo management: publish cascade, dashboard, and the repos tool · `ready` `ts` `rust` · [repos.fuz.dev](https://repos.fuz.dev/)
 - **[fuz-stack](https://github.com/fuzdev/docs.fuz.dev)** · the agent skill that teaches the conventions of the stack · `ready` · [docs.fuz.dev](https://docs.fuz.dev/skills/fuz-stack)
 - **[corpora](https://github.com/fuzdev/corpora)** · pinned snapshot of real-world code for language-tool gates and benchmarks · `ready`
+
+### native and data
+
+System tools in Rust: set up and deploy to Linux machines, and an embeddable Postgres-compatible engine that makes tests fast today and aims to go places the elephant can't fit.
+
+- **[zap](https://github.com/fuzdev/zap)** · convergent machine-state management: set up and ship to Linux machines from TypeScript · `early` `ts` `rust` · [zap.fuz.dev](https://zap.fuz.dev/)
+- **[pglet](https://github.com/fuzdev/pglet)** · small embeddable Postgres-compatible engine, native and WASM · `early` `rust`
 
 ### utilities
 
@@ -68,13 +80,6 @@ Small building blocks: helpers JS lacks, types, async, schemas, and hashing.
 - **[fuz_util](https://github.com/fuzdev/fuz_util)** · utility belt for JS: helpers, types, async, and logging · `ready` `ts` · [util.fuz.dev](https://util.fuz.dev/)
 - **[fuz_schema](https://github.com/fuzdev/fuz_schema)** · performance-focused schema library for JS, with a Rust side that validates JSON text · `ready` `ts` `rust` · [schema.fuz.dev](https://schema.fuz.dev/)
 - **[blake3](https://github.com/fuzdev/blake3)** · BLAKE3 hashing compiled to WASM · `ready` `rust` `wasm`
-
-### native and data
-
-System tools in Rust: set up and deploy to Linux machines, and an embeddable Postgres-compatible engine that makes tests fast today and aims to go places the elephant can't fit.
-
-- **[zap](https://github.com/fuzdev/zap)** · convergent machine-state management: set up and ship to Linux machines from TypeScript · `early` `ts` `rust` · [zap.fuz.dev](https://zap.fuz.dev/)
-- **[pglet](https://github.com/fuzdev/pglet)** · small embeddable Postgres-compatible engine, native and WASM · `early` `rust`
 
 ## what it rests on
 
