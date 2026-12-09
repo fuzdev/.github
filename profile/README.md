@@ -78,7 +78,7 @@ System tools in Rust: set up and deploy to Linux machines, and an embeddable Pos
 Small building blocks: helpers JS lacks, types, async, schemas, and hashing.
 
 - **[fuz_util](https://github.com/fuzdev/fuz_util)** · utility belt for JS: helpers, types, async, and logging · `ready` `ts` · [util.fuz.dev](https://util.fuz.dev/)
-- **[fuz_schema](https://github.com/fuzdev/fuz_schema)** · performance-focused schema library for JS, with a Rust side that validates JSON text · `ready` `ts` `rust` · [schema.fuz.dev](https://schema.fuz.dev/)
+- **[fuz_schema](https://github.com/fuzdev/fuz_schema)** · performance-focused schema library for JS, with a Rust side that validates JSON text · `ready` `ts` `rust` · [schema.fuz.dev](https://schema.fuz.dev/) · [intro post](https://www.fuz.dev/blog/2-claude-and-i-pushed-valibots-design-further-on-size-startup-memory-and-speed-with-fuz-schema)
 - **[blake3](https://github.com/fuzdev/blake3)** · BLAKE3 hashing compiled to WASM · `ready` `rust` `wasm`
 
 ## what it rests on

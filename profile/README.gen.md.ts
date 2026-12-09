@@ -40,6 +40,7 @@ const render_piece = (piece: StackPiece): string => {
 	].join(' ');
 	const parts = [`**[${piece.name}](${piece.repo})**`, piece.tagline, chips];
 	if (piece.site) parts.push(`[${site_label(piece.site)}](${piece.site})`);
+	if (piece.post) parts.push(`[intro post](${piece.post})`);
 	return `- ${parts.join(SEP)}`;
 };
 
