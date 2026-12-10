@@ -40,7 +40,7 @@ Apps for people who build software: a garage for power users and devs with its n
 
 A backend in TypeScript or Rust or both, sharing one server pattern for auth, sessions, database, and APIs and one data model of cells, facts, and actions, with SvelteKit in front, deploys local-first or to the cloud, and a template to start from.
 
-- **[fuz](https://github.com/fuzdev/fuz)** · the fuz CLI, fuzd daemon, and the Rust crates beneath the stack's servers · `early` `rust`
+- **[fuz](https://github.com/fuzdev/fuz)** · the fuz CLI, fuzd daemon, and Rust crates beneath the Fuz stack's servers · `early` `rust`
 - **[fuz_app](https://github.com/fuzdev/fuz_app)** · fullstack app library: auth, sessions, accounts, database, and middleware for SvelteKit and Hono · `early` `ts` · [app.fuz.dev](https://app.fuz.dev/)
 - **[fuz_template](https://github.com/fuzdev/fuz_template)** · starter template for SvelteKit web apps, Rust native tools, or both · `ready` `ts` `svelte` `rust` · [template.fuz.dev](https://template.fuz.dev/)
 
