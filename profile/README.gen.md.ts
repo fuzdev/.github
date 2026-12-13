@@ -1,9 +1,9 @@
 /**
  * Generates the fuzdev org profile, rendered at github.com/fuzdev, from the
- * stack data behind fuz.dev's `/stack` page. The data is imported straight
- * from the sibling fuz.dev checkout so the two never disagree about what
- * exists; this file owns only the GitHub-flavored presentation. Run with
- * `gro gen profile/README.gen.md.ts` from the repo root.
+ * stack data behind fuz.dev's `/stack` page. The data is imported from the
+ * `fuz.dev` package, a `file:` dependency on the sibling checkout, so the two
+ * never disagree about what exists; this file owns only the GitHub-flavored
+ * presentation. `CLAUDE.md` has the commands.
  *
  * @module
  */
@@ -16,7 +16,7 @@ import {
 	STACK_STATUSES,
 	type StackPiece,
 	type StackStatus
-} from '../../fuz.dev/src/routes/stack/stack.ts';
+} from 'fuz.dev/stack.ts';
 
 const FUZ_DEV_URL = 'https://www.fuz.dev';
 const ORG_URL = 'https://github.com/fuzdev';
@@ -101,6 +101,5 @@ ${foundation_groups
 [fuz.dev](${FUZ_DEV_URL}/)${SEP}[contributing](${FUZ_DEV_URL}/contributing)${SEP}[discussions](${DISCUSSIONS_URL})${SEP}[security](${HEALTH_FILES_URL}/SECURITY.md)${SEP}[code of conduct](${HEALTH_FILES_URL}/CODE_OF_CONDUCT.md)`);
 
 		return { content: sections.join('\n\n') + '\n', format: false };
-	},
-	inputs: { files: ['../fuz.dev/src/routes/stack/stack.ts'] }
+	}
 };

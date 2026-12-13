@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@fuzdev/fuz_schema": "^0.8.0",
+    "@fuzdev/fuz_util": "^0.88.0",
+    "esm-env": "^1.2.2",
+    "fuz.dev": "file:../fuz.dev"
+  }
+}
