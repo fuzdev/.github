@@ -1,9 +1,9 @@
 /**
  * Generates the fuzdev org profile, rendered at github.com/fuzdev, from the
  * stack data behind fuz.dev's `/stack` page. The data is imported from the
- * `fuz.dev` package, a `file:` dependency on the sibling checkout, so the two
- * never disagree about what exists; this file owns only the GitHub-flavored
- * presentation. `CLAUDE.md` has the commands.
+ * `fuz.dev` package, a `file:` dependency on the sibling checkout, so a change
+ * there reaches the profile when this gen is run again; this file owns only the
+ * GitHub-flavored presentation. `CLAUDE.md` has the commands.
  *
  * @module
  */
