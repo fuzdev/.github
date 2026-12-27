@@ -70,7 +70,7 @@ Run tasks, parse and format in the terminal or editor, analyze code, and manage 
 
 System tools in Rust: set up and deploy to Linux machines, and an embeddable Postgres-compatible engine for fast tests and more.
 
-- **[zap](https://github.com/fuzdev/zap)** · convergent machine-state management: set up and ship to Linux machines from TypeScript · `early` `ts` `rust` · [zap.fuz.dev](https://zap.fuz.dev/)
+- **[zap](https://github.com/fuzdev/zap)** · convergent machine-state management in Rust: set up and ship to Linux machines from sandboxed TypeScript configs · `early` `ts` `rust` · [zap.fuz.dev](https://zap.fuz.dev/)
 - **[pglet](https://github.com/fuzdev/pglet)** · vibecoded embeddable postgres for going places the elephant can't fit, and faster tests · `early` `rust`
 
 ### utilities
@@ -84,8 +84,9 @@ Small building blocks: helpers JS lacks, types, async, schemas, and hashing.
 ## foundations
 
 The above are the stack's first-party software projects.
-Fuz builds on the following open technologies, relying on their communities:
+Fuz builds on and speaks the following open technologies, relying on their communities:
 
+- **protocols** · HTTP, WebSocket, WebRTC, JSON-RPC, MCP, Git, Postgres, email, RSS, Atom, JSON Feed, Atproto, ActivityPub · Fuz participates in open networks instead of making its own. HTTP, WebSocket, WebRTC, JSON-RPC, Git, and Postgres work today, and the blogs publish Atom. Email, reading feeds, Atproto, ActivityPub, and MCP are planned.
 - **languages and runtimes** · TypeScript, Node, V8, Rust, Cargo, WASM · TypeScript on Node for the web side, Rust for native tools and WASM in the browser.
 - **frontend** · Svelte, SvelteKit, HTML, CSS, JS, Web APIs
 - **data** · filesystem, PostgreSQL, PGlite

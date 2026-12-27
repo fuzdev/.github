@@ -87,7 +87,7 @@ ${layer.pieces.map(render_piece).join('\n')}`);
 		sections.push(`## foundations
 
 The above are the stack's first-party software projects.
-Fuz builds on the following open technologies, relying on their communities:
+Fuz builds on and speaks the following open technologies, relying on their communities:
 
 ${foundation_groups
 	.map((group) =>
