@@ -56,22 +56,17 @@ Semantic HTML that looks good by default, Svelte components and theming, syntax 
 
 ### tooling
 
-Run tasks, parse and format in the terminal or editor, analyze code, and manage many repos, with an agent skill that teaches the conventions.
+Run tasks, parse and format in the terminal or editor, analyze code, manage many repos, set up and deploy to Linux machines, and test on a small Postgres-compatible engine, with an agent skill that teaches the conventions.
 
 - **[gro](https://github.com/fuzdev/gro)** · security-first JS runtime and toolchain on V8 · `experimental` `ts` `rust`
 - **[tsv](https://github.com/fuzdev/tsv)** · precise language tools for TypeScript, JS, CSS, and Svelte: parser and formatter · `ready` `rust` · [tsv.fuz.dev](https://tsv.fuz.dev/)
 - **[tsv-format](https://github.com/fuzdev/vscode-extension-tsv-format)** · VS Code extension: format on save, powered by tsv · `ready` `wasm` `ts`
 - **[svelte-docinfo](https://github.com/fuzdev/svelte-docinfo)** · static analysis for TypeScript and Svelte 5, feeding docs and tools · `ready` `ts` · [svelte-docinfo.fuz.dev](https://svelte-docinfo.fuz.dev/)
 - **[fuz_repos](https://github.com/fuzdev/fuz_repos)** · multi-repo management: publish cascade, dashboard, and the repos tool · `ready` `ts` `rust` · [repos.fuz.dev](https://repos.fuz.dev/)
-- **[fuz-stack](https://github.com/fuzdev/docs.fuz.dev)** · the agent skill that teaches the conventions of the stack · `ready` · [docs.fuz.dev](https://docs.fuz.dev/skills/fuz-stack)
-- **[corpora](https://github.com/fuzdev/corpora)** · pinned snapshot of real-world code for language-tool gates and benchmarks · `ready`
-
-### native and data
-
-System tools in Rust: set up and deploy to Linux machines, and an embeddable Postgres-compatible engine for fast tests and more.
-
 - **[zap](https://github.com/fuzdev/zap)** · convergent machine-state management in Rust: set up and ship to Linux machines from sandboxed TypeScript configs · `early` `ts` `rust` · [zap.fuz.dev](https://zap.fuz.dev/)
 - **[pglet](https://github.com/fuzdev/pglet)** · vibecoded embeddable postgres for going places the elephant can't fit, and faster tests · `early` `rust`
+- **[fuz-stack](https://github.com/fuzdev/docs.fuz.dev)** · the agent skill that teaches the conventions of the stack · `ready` · [docs.fuz.dev](https://docs.fuz.dev/skills/fuz-stack)
+- **[corpora](https://github.com/fuzdev/corpora)** · pinned snapshot of real-world code for language-tool gates and benchmarks · `ready`
 
 ### utilities
 
