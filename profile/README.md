@@ -59,8 +59,7 @@ Semantic HTML that looks good by default, Svelte components and theming, syntax 
 Run tasks, parse and format in the terminal or editor, analyze code, manage many repos, set up and deploy to Linux machines, and test on a small Postgres-compatible engine, with an agent skill that teaches the conventions.
 
 - **[gro](https://github.com/fuzdev/gro)** · security-first JS runtime and toolchain on V8 · `experimental` `ts` `rust`
-- **[tsv](https://github.com/fuzdev/tsv)** · precise language tools for TypeScript, JS, CSS, and Svelte: parser and formatter · `ready` `rust` · [tsv.fuz.dev](https://tsv.fuz.dev/)
-- **[tsv-format](https://github.com/fuzdev/vscode-extension-tsv-format)** · VS Code extension: format on save, powered by tsv · `ready` `wasm` `ts`
+- **[tsv](https://github.com/fuzdev/tsv)** · precise language tools for TypeScript, JS, CSS, and Svelte: parser, formatter, and VS Code extension · `ready` `rust` · [tsv.fuz.dev](https://tsv.fuz.dev/)
 - **[svelte-docinfo](https://github.com/fuzdev/svelte-docinfo)** · static analysis for TypeScript and Svelte 5, feeding docs and tools · `ready` `ts` · [svelte-docinfo.fuz.dev](https://svelte-docinfo.fuz.dev/)
 - **[fuz_repos](https://github.com/fuzdev/fuz_repos)** · multi-repo management: publish cascade, dashboard, and the repos tool · `ready` `ts` `rust` · [repos.fuz.dev](https://repos.fuz.dev/)
 - **[zap](https://github.com/fuzdev/zap)** · convergent machine-state management in Rust: set up and ship to Linux machines from sandboxed TypeScript configs · `early` `ts` `rust` · [zap.fuz.dev](https://zap.fuz.dev/)
