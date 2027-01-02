@@ -81,8 +81,9 @@ The above are the stack's first-party software projects.
 Fuz builds on and speaks the following open technologies, relying on their communities:
 
 - **protocols** · HTTP, WebSocket, WebRTC, JSON-RPC, MCP, Git, Postgres, email, RSS, Atom, JSON Feed, Atproto, ActivityPub · Fuz participates in open networks instead of making its own. HTTP, WebSocket, WebRTC, JSON-RPC, Git, and Postgres work today, and the blogs publish Atom. Email, reading feeds, Atproto, ActivityPub, and MCP are planned.
-- **languages and runtimes** · TypeScript, Node, V8, Rust, Cargo, WASM · TypeScript on Node for the web side, Rust for native tools and WASM in the browser.
-- **frontend** · Svelte, SvelteKit, HTML, CSS, JS, Web APIs
+- **languages and runtimes** · TypeScript, Node, Bun, V8, Rust, Cargo, WASM · TypeScript on Node for the web side, Rust for native tools and WASM in the browser.
+- **frontend** · Svelte, SvelteKit, Vite, HTML, CSS, JS, Web APIs
+- **backend** · Hono, Axum, Tokio
 - **data** · filesystem, PostgreSQL, PGlite
 - **OS** · Linux · Developed and deployed on Linux; macOS and Windows support varies by tool.
 
